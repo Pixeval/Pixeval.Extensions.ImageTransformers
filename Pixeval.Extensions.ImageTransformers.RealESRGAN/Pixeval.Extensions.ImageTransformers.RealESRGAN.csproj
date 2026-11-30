@@ -8,6 +8,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+		<PackageReference Include="FluentIcons.Common" Version="2.1.345" />
 		<PackageReference Include="Pixeval.Extensions.SDK" Version="5.0.0" />
 
 		<EmbeddedResource Include="Assets/logo.png" Link="logo.png" LogicalName="logo" />
